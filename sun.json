@@ -1,0 +1,382 @@
+{
+  "id": "sun-goblinodds",
+  "repo_url": "",
+  "viewer_url": "",
+  "manifest_url": "",
+  "museum_copy": {
+    "title": "@goblinodds Solar Museum",
+    "subtitle": "Community Archive proof-of-search map.",
+    "warning": "Archive terrain, not reputation. Raw coverage ends where the archive/upload/API ends."
+  },
+  "sun": {
+    "id": "sun_86ee4edcdf87",
+    "display_name": "goblinodds",
+    "user_id": "@goblinodds",
+    "description": "Community Archive-derived proof-of-search sun for @goblinodds.",
+    "document_count": 219263,
+    "word_count": 3437102,
+    "active_days": 2342,
+    "emissions": [
+      "Yeah",
+      "Think",
+      "Good",
+      "Lol",
+      "Dont",
+      "Want"
+    ],
+    "generated_at": "2026-06-28T21:57:31.887633+00:00",
+    "color": "#f59e0b",
+    "mass": 15.05
+  },
+  "planets": [
+    {
+      "id": "planet_030b642545a2",
+      "name": "Yeah",
+      "summary": "Archive cluster around yeah: 185561 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "yeah",
+        "time",
+        "yes",
+        "thing",
+        "maybe"
+      ],
+      "artifacts": [
+        {
+          "id": "art_de33a1370c91",
+          "title": "Yeah receipt from 2023-12-30",
+          "excerpt": "maybe this should be obvious or something but it feels like a gamechanger to have a partner you can really use as a second brain\n\nlike your values are so aligned that you can just get an incredible second opinion on basically any topic\n\nand it's just on tap??",
+          "source_document_id": "1740998558520848582",
+          "timestamp": "2023-12-30T07:29:37+00:00",
+          "url": "https://x.com/goblinodds/status/1740998558520848582",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: yeah, time, yes, thing."
+        },
+        {
+          "id": "art_fce171b5b9da",
+          "title": "Yeah receipt from 2024-07-28",
+          "excerpt": "Jane Austen has a great bit in Emma where she demonstrates the importance of polite fictions\n\nthere's this character called Miss Bates who was born into wealth and class but is now a poor spinster who relies on the kindness of others https://t.co/KAURE1B5zV",
+          "source_document_id": "1817614331971789301",
+          "timestamp": "2024-07-28T17:33:21+00:00",
+          "url": "https://x.com/goblinodds/status/1817614331971789301",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: yeah, time, yes, thing."
+        },
+        {
+          "id": "art_71000436a79b",
+          "title": "Yeah receipt from 2021-09-26",
+          "excerpt": "BDSM references hit different ever since i accidentally went to a sex dungeon and learned that the venn diagram of \"people who are into kink\" and \"people who are into LARPing and board game nights\" is a circle",
+          "source_document_id": "1441997534738595840",
+          "timestamp": "2021-09-26T05:26:17+00:00",
+          "url": "https://x.com/goblinodds/status/1441997534738595840",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: yeah, time, yes, thing."
+        },
+        {
+          "id": "art_ce0fa4aa80ca",
+          "title": "Yeah receipt from 2024-07-28",
+          "excerpt": "it's astonishing to me when grown adults encounter opportunities for civility and decide to turn down those opportunities in favor of trying to make people feel badly about themselves in the name of \"the truth\"",
+          "source_document_id": "1817614356869181640",
+          "timestamp": "2024-07-28T17:33:26+00:00",
+          "url": "https://x.com/goblinodds/status/1817614356869181640",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: yeah, time, yes, thing."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_6f4253d97f6d",
+      "proof_score": 1,
+      "mass": 44.298,
+      "color": "#14b8a6",
+      "cluster_id": 0
+    },
+    {
+      "id": "planet_8e214149862a",
+      "name": "Think",
+      "summary": "Archive cluster around think: 10622 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "think",
+        "dont",
+        "good",
+        "actually",
+        "thing"
+      ],
+      "artifacts": [
+        {
+          "id": "art_dccc0270633a",
+          "title": "Think receipt from 2024-07-28",
+          "excerpt": "it's a minor comment, but it's awful, because it's one thing for someone in a vulnerable position to make a joke about themselves, but it's quite another for someone in a much, much better position to double down on that joke-- destroying two polite fictions at once, i think",
+          "source_document_id": "1817614349231440260",
+          "timestamp": "2024-07-28T17:33:25+00:00",
+          "url": "https://x.com/goblinodds/status/1817614349231440260",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, dont, good, actually."
+        },
+        {
+          "id": "art_aa6a85888784",
+          "title": "Think receipt from 2024-08-22",
+          "excerpt": "i used to think my experience of sexuality was extremely weird but turns out \"little to no interest in sex outside of a relationship\" and \"terrified of anything that suggests a guy might ever want to fuck you\" are a bog standard for a very common Type of Girl",
+          "source_document_id": "1826657665331986892",
+          "timestamp": "2024-08-22T16:28:19+00:00",
+          "url": "https://x.com/goblinodds/status/1826657665331986892",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, dont, good, actually."
+        },
+        {
+          "id": "art_34ff9d701dc7",
+          "title": "Think receipt from 2024-08-20",
+          "excerpt": "i think a lot of guys miss the fact that girls, even ones who arent thinking abt having kids, are typically hard-wired with some deep expectation of being incapacitated for long periods and legit relying on someone else for help",
+          "source_document_id": "1825946798223143235",
+          "timestamp": "2024-08-20T17:23:35+00:00",
+          "url": "https://x.com/goblinodds/status/1825946798223143235",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, dont, good, actually."
+        },
+        {
+          "id": "art_5a4589fa4625",
+          "title": "Think receipt from 2024-06-29",
+          "excerpt": "me: ugh i think i feel a migraine coming on\n\nbf: you should rest!\n\nme: but it's coming either way i can try to squeeze out another hour or two of work before it hits??\n\nbf: WHAT\n\nbf: WHAT ???!!!!",
+          "source_document_id": "1807108543692284069",
+          "timestamp": "2024-06-29T17:47:05+00:00",
+          "url": "https://x.com/goblinodds/status/1807108543692284069",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: think, dont, good, actually."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_5ef9bf69d34b",
+      "proof_score": 1,
+      "mass": 38.042,
+      "color": "#f59e0b",
+      "cluster_id": 1
+    },
+    {
+      "id": "planet_9ab4f5c4c7df",
+      "name": "Good",
+      "summary": "Archive cluster around good: 8500 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "good",
+        "really",
+        "point",
+        "actually",
+        "know"
+      ],
+      "artifacts": [
+        {
+          "id": "art_49fbe06d9e51",
+          "title": "Good receipt from 2024-08-11",
+          "excerpt": "dating apps are good bc they make it really easy to meet ppl and \"not meeting ppl\" is one of the main reasons ppl are single\n\nbut they increase the stakes of meeting ppl while lowering the investment in those ppl which is \n\nastonishingly counterproductive",
+          "source_document_id": "1822668844088881248",
+          "timestamp": "2024-08-11T16:18:10+00:00",
+          "url": "https://x.com/goblinodds/status/1822668844088881248",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, really, point, actually."
+        },
+        {
+          "id": "art_0b401fa76a88",
+          "title": "Good receipt from 2024-04-08",
+          "excerpt": "\"all the good ones are married\" is such an insane self-own",
+          "source_document_id": "1777454139905298831",
+          "timestamp": "2024-04-08T21:51:05+00:00",
+          "url": "https://x.com/goblinodds/status/1777454139905298831",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, really, point, actually."
+        },
+        {
+          "id": "art_458938355bf5",
+          "title": "Good receipt from 2024-08-31",
+          "excerpt": "only dunking on this bc it resonates with me so hard lol: it's good to be able to get along with lots of people, actually, and this kind of thinking is just cope for poor social skills https://t.co/8PDyRBu4GC",
+          "source_document_id": "1829743313064206658",
+          "timestamp": "2024-08-31T04:49:35+00:00",
+          "url": "https://x.com/goblinodds/status/1829743313064206658",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, really, point, actually."
+        },
+        {
+          "id": "art_66cf124126c3",
+          "title": "Good receipt from 2023-02-25",
+          "excerpt": "there's a maddening tension between the very legitimate ideas that:\n\n- a woman should be able to attend a conference on professional terms, without being hit on left and right\n\n- dating is GOOD, approaching people who share your interests (and profession!) is GOOD",
+          "source_document_id": "1629605218404143105",
+          "timestamp": "2023-02-25T22:12:15+00:00",
+          "url": "https://x.com/goblinodds/status/1629605218404143105",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: good, really, point, actually."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_d872d8ac72c1",
+      "proof_score": 1,
+      "mass": 36.226,
+      "color": "#8b5cf6",
+      "cluster_id": 2
+    },
+    {
+      "id": "planet_f0dc70fc7360",
+      "name": "Lol",
+      "summary": "Archive cluster around lol: 6244 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "lol",
+        "dont",
+        "maybe",
+        "too",
+        "time"
+      ],
+      "artifacts": [
+        {
+          "id": "art_0044dae632cc",
+          "title": "Lol receipt from 2024-01-31",
+          "excerpt": "i really should start collecting passive-copy that's clearly just there for legal reasons lol i've run into like 3 instances just this week\n\nexhibit A, Van Leeuwen ice cream: https://t.co/7v8mGojEJy",
+          "source_document_id": "1752576618823094443",
+          "timestamp": "2024-01-31T06:16:41+00:00",
+          "url": "https://x.com/goblinodds/status/1752576618823094443",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: lol, dont, maybe, too."
+        },
+        {
+          "id": "art_c20eca1eb571",
+          "title": "Lol receipt from 2024-04-23",
+          "excerpt": "i was so mad when i found this out lol i was bustin my ass to get 3hrs of real work done every day as a chronically ill freelancer making like $30k a year and thinking i just had a bad work ethic and could never cut it in a \"real job\" https://t.co/van6iEogyo",
+          "source_document_id": "1782848257397518611",
+          "timestamp": "2024-04-23T19:05:22+00:00",
+          "url": "https://x.com/goblinodds/status/1782848257397518611",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: lol, dont, maybe, too."
+        },
+        {
+          "id": "art_6f7223c63d9e",
+          "title": "Lol receipt from 2024-06-30",
+          "excerpt": "@UnfinishedOwl lol what the FUCK what was the context 😂",
+          "source_document_id": "1807419903323885857",
+          "timestamp": "2024-06-30T14:24:19+00:00",
+          "url": "https://x.com/goblinodds/status/1807419903323885857",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: lol, dont, maybe, too."
+        },
+        {
+          "id": "art_6d2d6134d858",
+          "title": "Lol receipt from 2024-09-01",
+          "excerpt": "@Ric4rdoTM @ellegist meanwhile the guys who didnt respect boundaries still dont respect boundaries lol absolute disaster",
+          "source_document_id": "1830255746484936708",
+          "timestamp": "2024-09-01T14:45:49+00:00",
+          "url": "https://x.com/goblinodds/status/1830255746484936708",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: lol, dont, maybe, too."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_3e212ad19052",
+      "proof_score": 1,
+      "mass": 35.245,
+      "color": "#06b6d4",
+      "cluster_id": 3
+    },
+    {
+      "id": "planet_7e3554d967d6",
+      "name": "Dont",
+      "summary": "Archive cluster around dont: 4362 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "dont",
+        "want",
+        "know",
+        "feel",
+        "things"
+      ],
+      "artifacts": [
+        {
+          "id": "art_7206b1ac7c46",
+          "title": "Dont receipt from 2022-06-01",
+          "excerpt": "occasional reminder that 80% of being attractive is projecting \"i dont hate myself or you\" and 20% is looking like you bathed and dressed yourself on purpose",
+          "source_document_id": "1532010772280262656",
+          "timestamp": "2022-06-01T14:46:46+00:00",
+          "url": "https://x.com/goblinodds/status/1532010772280262656",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: dont, want, know, feel."
+        },
+        {
+          "id": "art_df566e4cfc34",
+          "title": "Dont receipt from 2024-06-03",
+          "excerpt": "realizing lots of guys dont have some deeply held sense that it's important to be a gentleman\n\nbc feminism means we're equals and the core of being a gentleman is a sense of noblesse noblige, which it's hard for people to imagine having for equals \n\n1/",
+          "source_document_id": "1797499393480008009",
+          "timestamp": "2024-06-03T05:23:45+00:00",
+          "url": "https://x.com/goblinodds/status/1797499393480008009",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: dont, want, know, feel."
+        },
+        {
+          "id": "art_d5d09efdc799",
+          "title": "Dont receipt from 2024-10-09",
+          "excerpt": "people who dont want to have to improve their mating dance: we should eliminate mating dances",
+          "source_document_id": "1844099943134625898",
+          "timestamp": "2024-10-09T19:37:42+00:00",
+          "url": "https://x.com/goblinodds/status/1844099943134625898",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: dont, want, know, feel."
+        },
+        {
+          "id": "art_68b31223c342",
+          "title": "Dont receipt from 2024-08-27",
+          "excerpt": "men dont prefer women with no ambition, they just prioritize things like kindness\n\nwomen dont prefer assholes, they just prioritize things like ambition\n\neveryone is just (understandably) mad they have to compete w ppl they consider beneath them",
+          "source_document_id": "1828258271653732416",
+          "timestamp": "2024-08-27T02:28:34+00:00",
+          "url": "https://x.com/goblinodds/status/1828258271653732416",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: dont, want, know, feel."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_e9c8c09b712a",
+      "proof_score": 1,
+      "mass": 35.207,
+      "color": "#f43f5e",
+      "cluster_id": 4
+    },
+    {
+      "id": "planet_bc5b08a3c154",
+      "name": "Want",
+      "summary": "Archive cluster around want: 3974 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "want",
+        "don",
+        "see",
+        "now",
+        "know"
+      ],
+      "artifacts": [
+        {
+          "id": "art_edd84b0e8aab",
+          "title": "Want receipt from 2023-12-09",
+          "excerpt": "god why are men so hard to get gifts for\n\nwtf do u people want",
+          "source_document_id": "1733612575298920491",
+          "timestamp": "2023-12-09T22:20:21+00:00",
+          "url": "https://x.com/goblinodds/status/1733612575298920491",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: want, don, see, now."
+        },
+        {
+          "id": "art_19a049621f97",
+          "title": "Want receipt from 2024-04-09",
+          "excerpt": "two horrifying new hypotheses about therapy:\n\n- therapy is more effective when u GENUINELY REALLY LIKE PEOPLE which i expect correlates to \"needing therapy way less\"\n\n- attractive therapists are more effective, bc u naturally want to impress them",
+          "source_document_id": "1777827118694682735",
+          "timestamp": "2024-04-09T22:33:10+00:00",
+          "url": "https://x.com/goblinodds/status/1777827118694682735",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: want, don, see, now."
+        },
+        {
+          "id": "art_e8896aa2b19a",
+          "title": "Want receipt from 2024-08-13",
+          "excerpt": "girls get mad bc a lot of guys want sex w/o commitment but like\n\na lot of nerdy guys want commitment and had trouble dating when dating was easy (university) bc none of the women they knew wanted anything beyond casual sex",
+          "source_document_id": "1823147870729433422",
+          "timestamp": "2024-08-13T00:01:39+00:00",
+          "url": "https://x.com/goblinodds/status/1823147870729433422",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: want, don, see, now."
+        },
+        {
+          "id": "art_993a2352f85c",
+          "title": "Want receipt from 2019-11-21",
+          "excerpt": "me in 2010, prepared to reach peak mental illness: rationality is what makes us human\n\nme in 2020: brains are basically just undercooked sausages, do whatever it takes to trick yours into doing what you want it to do, maybe i'll become a wiccan",
+          "source_document_id": "1197636568720130048",
+          "timestamp": "2019-11-21T22:03:03+00:00",
+          "url": "https://x.com/goblinodds/status/1197636568720130048",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: want, don, see, now."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_55a707def840",
+      "proof_score": 1,
+      "mass": 34.602,
+      "color": "#84cc16",
+      "cluster_id": 5
+    }
+  ],
+  "provenance": {
+    "builder": "community-solar-systems-factory",
+    "source": "Community Archive raw archive + Supabase incremental dumps",
+    "archive_file": "data/archive.json",
+    "archive_posts": "data/archive_posts.jsonl",
+    "updates_dir": "data/updates",
+    "merged_posts": "data/merged_posts.jsonl",
+    "trust_os_mapping": {
+      "sun": "account corpus gravity center",
+      "planet": "visitable topic cluster",
+      "artifact": "dated quote-backed archive receipt"
+    }
+  }
+}
